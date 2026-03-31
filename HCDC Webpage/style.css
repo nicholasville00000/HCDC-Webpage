@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #0a192f;
+    color: #e6f1ff;
+    line-height: 1.6;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+
+    background: rgba(10, 25, 47, 0.6);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+    transition: 0.4s ease;
+}
+
+header.scrolled {
+    background: rgba(10, 25, 47, 0.9);
+    padding: 10px 30px;
+    box-shadow: 0 8px 25px rgba(15, 82, 186, 0.4);
+    border-bottom: 2px solid #0f52ba;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 80px;
+    transition: 0.4s;
+}
+
+.site-title {
+    font-size: 2rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+header.scrolled img {
+    width: 50px;
+}
+
+header.scrolled .site-title {
+    font-size: 1.2rem;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ccd6f6;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1e90ff;
+    text-shadow: 0 0 8px #1e90ff;
+}
+
+.toggle-btn {
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(135deg, #0f52ba, #1e90ff);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #1e90ff, 0 0 20px #0f52ba;
+}
+
+.hero {
+    text-align: center;
+    padding: 140px 20px 80px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: #8892b0;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    background: linear-gradient(135deg, #0f52ba, #1e90ff);
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #1e90ff, 0 0 30px #0f52ba;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    background: #112240;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 4px solid #0f52ba;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(30,144,255,0.4);
+}
+
+.card h3 {
+    color: #e6f1ff;
+}
+
+.card p,
+.card li {
+    color: #a8b2d1;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0a192f;
+    color: #8892b0;
+    border-top: 1px solid #0f52ba;
+}
+
+body.light-mode {
+    background: #f18c79;
+    color: #111; /* 🔥 strong readable */
+}
+
+body.light-mode header {
+    background: rgba(241, 140, 121, 0.85);
+    border-bottom: 2px solid rgba(199, 58, 45, 0.6);
+}
+
+body.light-mode header.scrolled {
+    background: rgba(241, 140, 121, 1);
+    border-bottom: 2px solid #c73a2d;
+}
+
+body.light-mode nav a {
+    color: #111;
+}
+
+body.light-mode nav a:hover {
+    color: #c73a2d;
+    text-shadow: 0 0 6px rgba(199, 58, 45, 0.5);
+}
+
+body.light-mode .hero p {
+    color: #2b2b2b;
+}
+
+body.light-mode .card {
+    background: #f4a189;
+    border-left: 4px solid #c73a2d;
+}
+
+body.light-mode .card h3 {
+    color: #111;
+}
+
+body.light-mode .card p,
+body.light-mode .card li {
+    color: #2b2b2b;
+}
+
+body.light-mode button {
+    background: linear-gradient(135deg, #c73a2d, #f18c79);
+    color: white;
+}
+
+body.light-mode button:hover {
+    box-shadow: 0 0 15px #f18c79, 0 0 30px #c73a2d;
+}
+
+body.light-mode .toggle-btn {
+    background: linear-gradient(135deg, #c73a2d, #f18c79);
+}
+
+body.light-mode footer {
+    background: #f18c79;
+    color: #111;
+    border-top: 1px solid #c73a2d;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+}
